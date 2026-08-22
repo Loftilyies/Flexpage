@@ -32,13 +32,26 @@ button {
     cursor: pointer;
 }
 
+.header,
+.rowcontainer,
+.info,
+.footer,
+.imagecontainer,
+.imagecolumn,
+.imageinfo,
+.finalsection,
+.quotecontainer,
+.bluecontainer,
+.calltoactioncontainer {
+    display: flex;
+}
+
 .title {
     font-size: 24px;
     color: #F9FAF8;
 }
 
 .header {
-    display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
@@ -47,7 +60,6 @@ button {
 }
 
 .rowcontainer {
-    display: flex;
     flex-direction: row;
     background-color: #1F2937;
     justify-content: center;
@@ -64,7 +76,6 @@ button {
 }
 
 .info {
-    display: flex;
     flex-flow: column wrap;
     justify-content: center;
     flex-grow: 0;
@@ -96,7 +107,6 @@ button {
 }
 
 .footer {
-    display: flex;
     flex-direction: row;
     background-color: #1F2937;
     align-items: center;
@@ -106,13 +116,11 @@ button {
 }
 
 .imagecontainer {
-    display: flex;
     flex-direction: row;
     gap: 120px;
 }
 
 .imagecolumn {
-    display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
@@ -136,7 +144,6 @@ button {
 }
 
 .imageinfo {
-    display: flex;
     flex-direction: column;
     gap: 30px;
     justify-content: flex-start;
@@ -145,7 +152,6 @@ button {
 }
 
 .quotecontainer {
-    display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
@@ -174,7 +180,6 @@ button {
 }
 
 .bluecontainer {
-    display: flex;
     flex-direction: row;
     border: solid 10px #3882F6;
     border-radius: 8px;
@@ -186,7 +191,6 @@ button {
 }
 
 .calltoactioncontainer {
-    display: flex;
     flex-direction: column;
 }
 
