@@ -22,6 +22,9 @@ a {
 }
 
 p {
+    padding: 0px 0px;
+    margin: 0px 0px;
+
     color: rgb(206, 204, 204);
 }
 
@@ -76,12 +79,15 @@ p {
     width: auto;
 }
 
-button.herobutton {
-    background-color: royalblue;
-    border: 1 solid royalblue;
-    border-radius: 8px;
+.defaultbutton {
+    background-color: #3882F6;
     color: white;
     padding: 8px 16px;
+}
+
+.herobutton {
+    border: 4px solid #3882F6;
+    border-radius: 8px;
 }
 
 .footer {
@@ -153,4 +159,43 @@ button.herobutton {
     align-self: flex-end;
     font-size: 20px;
     font-weight: 900;
+}
+
+.finalsection {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 100px 300px;
+}
+
+.bluecontainer {
+    display: flex;
+    flex-direction: row;
+    border: solid 10px #3882F6;
+    border-radius: 8px;
+    background-color: #3882F6;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 50px 150px;
+}
+
+.calltoactioncontainer {
+    display: flex;
+    flex-direction: column;
+}
+
+.calltoaction {
+    font-size: 25px;
+    font-weight: 900;
+    color: white;
+}
+
+.actionbutton {
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 8px;
+}
+
+.action {
+    font-size: 15px;
 }
