@@ -28,6 +28,10 @@ p {
     color: rgb(206, 204, 204);
 }
 
+button {
+    cursor: pointer;
+}
+
 .title {
     font-size: 24px;
     color: #F9FAF8;
@@ -67,6 +71,7 @@ p {
     flex-shrink: 0;
     width: 500px;
     align-items: flex-start;
+    gap: 15px;
 }
 
 .info p {
